@@ -1,7 +1,7 @@
 {
   "updated": "2026-11-20",
-  "as_of_date": "2026-12-03",
-  "count": 112,
+  "as_of_date": "2026-12-04",
+  "count": 113,
   "families": [
     {
       "family_id": "family-evdb-1138",
@@ -4472,6 +4472,49 @@
         {
           "id": "evdb-3580",
           "name": "Mercedes-Benz EQS 580 4MATIC (MY26)"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-3592",
+      "variant_ids": [
+        "evdb-3592"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-3592",
+          "name": "Audi Q4 Sportback e-tron performance (MY27)",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "new",
+      "automatic_reason": "Awaiting six months after release/estimated first seen",
+      "lifecycle_status": "new",
+      "next_check_date": "2026-12-04",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2026-06-04",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Awaiting six months after release/estimated first seen",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-3592",
+          "name": "Audi Q4 Sportback e-tron performance (MY27)"
         }
       ]
     },
