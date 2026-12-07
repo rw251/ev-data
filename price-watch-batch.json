@@ -1,0 +1,438 @@
+{
+  "updated": "2026-11-20",
+  "as_of_date": "2026-12-07",
+  "count": 10,
+  "families": [
+    {
+      "family_id": "family-evdb-1138",
+      "variant_ids": [
+        "evdb-1138"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1138",
+          "name": "Tesla Model 3 Long Range AWD",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2019-07-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1138",
+          "name": "Tesla Model 3 Long Range AWD"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1252",
+      "variant_ids": [
+        "evdb-1252"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1252",
+          "name": "BMW i4 eDrive40",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2021-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1252",
+          "name": "BMW i4 eDrive40"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1321",
+      "variant_ids": [
+        "evdb-1321"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1321",
+          "name": "Tesla Model 3 Long Range AWD",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2020-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1321",
+          "name": "Tesla Model 3 Long Range AWD"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1322",
+      "variant_ids": [
+        "evdb-1322"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1322",
+          "name": "Tesla Model 3 Performance",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2020-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1322",
+          "name": "Tesla Model 3 Performance"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1323",
+      "variant_ids": [
+        "evdb-1323"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1323",
+          "name": "Tesla Model S Long Range Plus",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2020-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1323",
+          "name": "Tesla Model S Long Range Plus"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1404",
+      "variant_ids": [
+        "evdb-1404"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1404",
+          "name": "Tesla Model S Dual Motor",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-01-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1404",
+          "name": "Tesla Model S Dual Motor"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1405",
+      "variant_ids": [
+        "evdb-1405"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1405",
+          "name": "Tesla Model S Plaid",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-01-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1405",
+          "name": "Tesla Model S Plaid"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1483",
+      "variant_ids": [
+        "evdb-1483"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1483",
+          "name": "Mercedes-Benz EQS 450+",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2021-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1483",
+          "name": "Mercedes-Benz EQS 450+"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1519",
+      "variant_ids": [
+        "evdb-1519"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1519",
+          "name": "BMW i4 M50",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2021-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1519",
+          "name": "BMW i4 M50"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-1591",
+      "variant_ids": [
+        "evdb-1591"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-1591",
+          "name": "Tesla Model 3 Long Range AWD",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2022-02-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-1591",
+          "name": "Tesla Model 3 Long Range AWD"
+        }
+      ]
+    }
+  ],
+  "due_count": 113
+}
