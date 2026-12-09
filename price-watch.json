@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-20",
-  "as_of_date": "2026-12-08",
-  "count": 113,
+  "updated": "2026-12-09",
+  "as_of_date": "2026-12-09",
+  "count": 114,
   "families": [
     {
       "family_id": "family-evdb-1138",
@@ -4601,6 +4601,49 @@
         {
           "id": "evdb-3605",
           "name": "Volkswagen ID.7 Tourer GTX (MY27)"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-3653",
+      "variant_ids": [
+        "evdb-3653"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-3653",
+          "name": "Mercedes-Benz GLC 250",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "new",
+      "automatic_reason": "Awaiting six months after release/estimated first seen",
+      "lifecycle_status": "new",
+      "next_check_date": "2026-12-09",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2026-06-09",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Awaiting six months after release/estimated first seen",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-3653",
+          "name": "Mercedes-Benz GLC 250"
         }
       ]
     },
