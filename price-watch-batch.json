@@ -4,230 +4,15 @@
   "count": 10,
   "families": [
     {
-      "family_id": "family-evdb-1619",
+      "family_id": "family-evdb-2026",
       "variant_ids": [
-        "evdb-1619"
+        "evdb-2026"
       ],
       "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
       "variants": [
         {
-          "id": "evdb-1619",
-          "name": "Tesla Model Y Long Range AWD",
-          "qualification": "qualified",
-          "manual_status": "unreviewed"
-        }
-      ],
-      "automatic_status": "watching",
-      "automatic_reason": "Established or unknown-age family; check immediately",
-      "lifecycle_status": "watching",
-      "next_check_date": "2026-11-20",
-      "first_seen_date": "2026-11-20",
-      "release_date": "2022-02-01",
-      "release_date_estimated": false,
-      "last_checked_date": null,
-      "last_attempted_date": null,
-      "last_check_outcome": null,
-      "last_observed_low_price_gbp": null,
-      "last_observed_mileage": null,
-      "last_observation_count": 0,
-      "price_observations": [],
-      "status_reason": "Established or unknown-age family; check immediately",
-      "status_override": null,
-      "due_date_override": null,
-      "solid_contender_approval": null,
-      "manually_overridden": false,
-      "checks": [],
-      "solid_contender_ready": false,
-      "updated_at": "2026-11-20",
-      "eligible_variants": [
-        {
-          "id": "evdb-1619",
-          "name": "Tesla Model Y Long Range AWD"
-        }
-      ]
-    },
-    {
-      "family_id": "family-evdb-1620",
-      "variant_ids": [
-        "evdb-1620"
-      ],
-      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
-      "variants": [
-        {
-          "id": "evdb-1620",
-          "name": "Tesla Model 3 Performance",
-          "qualification": "qualified",
-          "manual_status": "unreviewed"
-        }
-      ],
-      "automatic_status": "watching",
-      "automatic_reason": "Established or unknown-age family; check immediately",
-      "lifecycle_status": "watching",
-      "next_check_date": "2026-11-20",
-      "first_seen_date": "2026-11-20",
-      "release_date": "2022-04-01",
-      "release_date_estimated": false,
-      "last_checked_date": null,
-      "last_attempted_date": null,
-      "last_check_outcome": null,
-      "last_observed_low_price_gbp": null,
-      "last_observed_mileage": null,
-      "last_observation_count": 0,
-      "price_observations": [],
-      "status_reason": "Established or unknown-age family; check immediately",
-      "status_override": null,
-      "due_date_override": null,
-      "solid_contender_approval": null,
-      "manually_overridden": false,
-      "checks": [],
-      "solid_contender_ready": false,
-      "updated_at": "2026-11-20",
-      "eligible_variants": [
-        {
-          "id": "evdb-1620",
-          "name": "Tesla Model 3 Performance"
-        }
-      ]
-    },
-    {
-      "family_id": "family-evdb-1906",
-      "variant_ids": [
-        "evdb-1906"
-      ],
-      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
-      "variants": [
-        {
-          "id": "evdb-1906",
-          "name": "BMW i5 eDrive40 Saloon (MY23-24)",
-          "qualification": "qualified",
-          "manual_status": "unreviewed"
-        }
-      ],
-      "automatic_status": "watching",
-      "automatic_reason": "Established or unknown-age family; check immediately",
-      "lifecycle_status": "watching",
-      "next_check_date": "2026-11-20",
-      "first_seen_date": "2026-11-20",
-      "release_date": "2023-05-01",
-      "release_date_estimated": false,
-      "last_checked_date": null,
-      "last_attempted_date": null,
-      "last_check_outcome": null,
-      "last_observed_low_price_gbp": null,
-      "last_observed_mileage": null,
-      "last_observation_count": 0,
-      "price_observations": [],
-      "status_reason": "Established or unknown-age family; check immediately",
-      "status_override": null,
-      "due_date_override": null,
-      "solid_contender_approval": null,
-      "manually_overridden": false,
-      "checks": [],
-      "solid_contender_ready": false,
-      "updated_at": "2026-11-20",
-      "eligible_variants": [
-        {
-          "id": "evdb-1906",
-          "name": "BMW i5 eDrive40 Saloon (MY23-24)"
-        }
-      ]
-    },
-    {
-      "family_id": "family-evdb-1971",
-      "variant_ids": [
-        "evdb-1971"
-      ],
-      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
-      "variants": [
-        {
-          "id": "evdb-1971",
-          "name": "CUPRA Tavascan Endurance",
-          "qualification": "qualified",
-          "manual_status": "unreviewed"
-        }
-      ],
-      "automatic_status": "watching",
-      "automatic_reason": "Established or unknown-age family; check immediately",
-      "lifecycle_status": "watching",
-      "next_check_date": "2026-11-20",
-      "first_seen_date": "2026-11-20",
-      "release_date": "2024-09-01",
-      "release_date_estimated": false,
-      "last_checked_date": null,
-      "last_attempted_date": null,
-      "last_check_outcome": null,
-      "last_observed_low_price_gbp": null,
-      "last_observed_mileage": null,
-      "last_observation_count": 0,
-      "price_observations": [],
-      "status_reason": "Established or unknown-age family; check immediately",
-      "status_override": null,
-      "due_date_override": null,
-      "solid_contender_approval": null,
-      "manually_overridden": false,
-      "checks": [],
-      "solid_contender_ready": false,
-      "updated_at": "2026-11-20",
-      "eligible_variants": [
-        {
-          "id": "evdb-1971",
-          "name": "CUPRA Tavascan Endurance"
-        }
-      ]
-    },
-    {
-      "family_id": "family-evdb-1976",
-      "variant_ids": [
-        "evdb-1976"
-      ],
-      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
-      "variants": [
-        {
-          "id": "evdb-1976",
-          "name": "Tesla Model 3 Long Range RWD",
-          "qualification": "qualified",
-          "manual_status": "unreviewed"
-        }
-      ],
-      "automatic_status": "watching",
-      "automatic_reason": "Established or unknown-age family; check immediately",
-      "lifecycle_status": "watching",
-      "next_check_date": "2026-11-20",
-      "first_seen_date": "2026-11-20",
-      "release_date": "2023-04-01",
-      "release_date_estimated": false,
-      "last_checked_date": null,
-      "last_attempted_date": null,
-      "last_check_outcome": null,
-      "last_observed_low_price_gbp": null,
-      "last_observed_mileage": null,
-      "last_observation_count": 0,
-      "price_observations": [],
-      "status_reason": "Established or unknown-age family; check immediately",
-      "status_override": null,
-      "due_date_override": null,
-      "solid_contender_approval": null,
-      "manually_overridden": false,
-      "checks": [],
-      "solid_contender_ready": false,
-      "updated_at": "2026-11-20",
-      "eligible_variants": [
-        {
-          "id": "evdb-1976",
-          "name": "Tesla Model 3 Long Range RWD"
-        }
-      ]
-    },
-    {
-      "family_id": "family-evdb-1992",
-      "variant_ids": [
-        "evdb-1992"
-      ],
-      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
-      "variants": [
-        {
-          "id": "evdb-1992",
-          "name": "Tesla Model 3 Long Range AWD (Highland)",
+          "id": "evdb-2026",
+          "name": "Škoda Enyaq Coupe vRS (MY24)",
           "qualification": "qualified",
           "manual_status": "unreviewed"
         }
@@ -256,20 +41,278 @@
       "updated_at": "2026-11-20",
       "eligible_variants": [
         {
-          "id": "evdb-1992",
-          "name": "Tesla Model 3 Long Range AWD (Highland)"
+          "id": "evdb-2026",
+          "name": "Škoda Enyaq Coupe vRS (MY24)"
         }
       ]
     },
     {
-      "family_id": "family-evdb-2008",
+      "family_id": "family-evdb-2031",
       "variant_ids": [
-        "evdb-2008"
+        "evdb-2031"
       ],
       "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
       "variants": [
         {
-          "id": "evdb-2008",
+          "id": "evdb-2031",
+          "name": "Volkswagen ID.5 Pro (MY24-25)",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2023-11-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-2031",
+          "name": "Volkswagen ID.5 Pro (MY24-25)"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-2114",
+      "variant_ids": [
+        "evdb-2114"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-2114",
+          "name": "BMW i5 eDrive40 Touring (MY24)",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-02-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-2114",
+          "name": "BMW i5 eDrive40 Touring (MY24)"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-2155",
+      "variant_ids": [
+        "evdb-2155"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-2155",
+          "name": "Mercedes-Benz EQS 350",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-10-08",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-2155",
+          "name": "Mercedes-Benz EQS 350"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-2158",
+      "variant_ids": [
+        "evdb-2158"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-2158",
+          "name": "Volkswagen ID.7 Tourer GTX (MY24-25)",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-08-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-2158",
+          "name": "Volkswagen ID.7 Tourer GTX (MY24-25)"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-2186",
+      "variant_ids": [
+        "evdb-2186"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-2186",
+          "name": "Tesla Model Y Long Range RWD",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-10-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-2186",
+          "name": "Tesla Model Y Long Range RWD"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-2188",
+      "variant_ids": [
+        "evdb-2188"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-2188",
+          "name": "Tesla Model 3 Performance (Highland)",
+          "qualification": "qualified",
+          "manual_status": "unreviewed"
+        }
+      ],
+      "automatic_status": "watching",
+      "automatic_reason": "Established or unknown-age family; check immediately",
+      "lifecycle_status": "watching",
+      "next_check_date": "2026-11-20",
+      "first_seen_date": "2026-11-20",
+      "release_date": "2024-05-01",
+      "release_date_estimated": false,
+      "last_checked_date": null,
+      "last_attempted_date": null,
+      "last_check_outcome": null,
+      "last_observed_low_price_gbp": null,
+      "last_observed_mileage": null,
+      "last_observation_count": 0,
+      "price_observations": [],
+      "status_reason": "Established or unknown-age family; check immediately",
+      "status_override": null,
+      "due_date_override": null,
+      "solid_contender_approval": null,
+      "manually_overridden": false,
+      "checks": [],
+      "solid_contender_ready": false,
+      "updated_at": "2026-11-20",
+      "eligible_variants": [
+        {
+          "id": "evdb-2188",
+          "name": "Tesla Model 3 Performance (Highland)"
+        }
+      ]
+    },
+    {
+      "family_id": "family-evdb-2193",
+      "variant_ids": [
+        "evdb-2193"
+      ],
+      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
+      "variants": [
+        {
+          "id": "evdb-2193",
           "name": "Mercedes-Benz EQS 450+",
           "qualification": "qualified",
           "manual_status": "unreviewed"
@@ -280,7 +323,7 @@
       "lifecycle_status": "watching",
       "next_check_date": "2026-11-20",
       "first_seen_date": "2026-11-20",
-      "release_date": "2023-06-01",
+      "release_date": "2024-04-01",
       "release_date_estimated": false,
       "last_checked_date": null,
       "last_attempted_date": null,
@@ -299,21 +342,21 @@
       "updated_at": "2026-11-20",
       "eligible_variants": [
         {
-          "id": "evdb-2008",
+          "id": "evdb-2193",
           "name": "Mercedes-Benz EQS 450+"
         }
       ]
     },
     {
-      "family_id": "family-evdb-2020",
+      "family_id": "family-evdb-2194",
       "variant_ids": [
-        "evdb-2020"
+        "evdb-2194"
       ],
       "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
       "variants": [
         {
-          "id": "evdb-2020",
-          "name": "Škoda Enyaq 85 (MY24)",
+          "id": "evdb-2194",
+          "name": "Mercedes-Benz EQS 450 4MATIC",
           "qualification": "qualified",
           "manual_status": "unreviewed"
         }
@@ -323,7 +366,7 @@
       "lifecycle_status": "watching",
       "next_check_date": "2026-11-20",
       "first_seen_date": "2026-11-20",
-      "release_date": "2023-10-01",
+      "release_date": "2025-04-24",
       "release_date_estimated": false,
       "last_checked_date": null,
       "last_attempted_date": null,
@@ -342,21 +385,21 @@
       "updated_at": "2026-11-20",
       "eligible_variants": [
         {
-          "id": "evdb-2020",
-          "name": "Škoda Enyaq 85 (MY24)"
+          "id": "evdb-2194",
+          "name": "Mercedes-Benz EQS 450 4MATIC"
         }
       ]
     },
     {
-      "family_id": "family-evdb-2024",
+      "family_id": "family-evdb-2199",
       "variant_ids": [
-        "evdb-2024"
+        "evdb-2199"
       ],
       "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
       "variants": [
         {
-          "id": "evdb-2024",
-          "name": "Škoda Enyaq Coupe 85 (MY24)",
+          "id": "evdb-2199",
+          "name": "BMW i4 eDrive40",
           "qualification": "qualified",
           "manual_status": "unreviewed"
         }
@@ -366,7 +409,7 @@
       "lifecycle_status": "watching",
       "next_check_date": "2026-11-20",
       "first_seen_date": "2026-11-20",
-      "release_date": "2023-10-01",
+      "release_date": "2024-06-01",
       "release_date_estimated": false,
       "last_checked_date": null,
       "last_attempted_date": null,
@@ -385,54 +428,11 @@
       "updated_at": "2026-11-20",
       "eligible_variants": [
         {
-          "id": "evdb-2024",
-          "name": "Škoda Enyaq Coupe 85 (MY24)"
-        }
-      ]
-    },
-    {
-      "family_id": "family-evdb-2025",
-      "variant_ids": [
-        "evdb-2025"
-      ],
-      "grouping_reason": "Conservative exact-variant seed; no equivalence inferred across batteries, drivetrains or generations.",
-      "variants": [
-        {
-          "id": "evdb-2025",
-          "name": "Škoda Enyaq Coupe 85x (MY24)",
-          "qualification": "qualified",
-          "manual_status": "unreviewed"
-        }
-      ],
-      "automatic_status": "watching",
-      "automatic_reason": "Established or unknown-age family; check immediately",
-      "lifecycle_status": "watching",
-      "next_check_date": "2026-11-20",
-      "first_seen_date": "2026-11-20",
-      "release_date": "2023-10-01",
-      "release_date_estimated": false,
-      "last_checked_date": null,
-      "last_attempted_date": null,
-      "last_check_outcome": null,
-      "last_observed_low_price_gbp": null,
-      "last_observed_mileage": null,
-      "last_observation_count": 0,
-      "price_observations": [],
-      "status_reason": "Established or unknown-age family; check immediately",
-      "status_override": null,
-      "due_date_override": null,
-      "solid_contender_approval": null,
-      "manually_overridden": false,
-      "checks": [],
-      "solid_contender_ready": false,
-      "updated_at": "2026-11-20",
-      "eligible_variants": [
-        {
-          "id": "evdb-2025",
-          "name": "Škoda Enyaq Coupe 85x (MY24)"
+          "id": "evdb-2199",
+          "name": "BMW i4 eDrive40"
         }
       ]
     }
   ],
-  "due_count": 105
+  "due_count": 95
 }
